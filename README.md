@@ -48,25 +48,24 @@ Este proyecto automatiza el despliegue de una infraestructura completa en AWS qu
 
 Internet
 
-&nbsp;   |
+        |
 
 Internet Gateway
 
-&nbsp;   |
+        |
 
 VPC (10.0.0.0/16)
-
-&nbsp;   |
+        |
 
 Public Subnet (10.0.1.0/24)
 
-&nbsp;   |
+        |
 
 EC2 Instance (t2.micro)
 
-&nbsp;   - Apache Web Server
+        - Apache Web Server
 
-&nbsp;   - Security Group (HTTP + SSH)
+        - Security Group (HTTP + SSH)
 
 
 
@@ -76,7 +75,7 @@ S3 Bucket (almacenamiento)
 
 
 
-\## Requisitos previos
+## Requisitos previos
 
 
 
@@ -118,7 +117,7 @@ cd terraform-aws-infrastructure
 
 
 
-\### 3. Inicializar Terraform
+### 3. Inicializar Terraform
 
 
 
@@ -140,13 +139,13 @@ terraform init
 
 ```bash
 
-\# Ver qué recursos se crearán
+# Ver qué recursos se crearán
 
 terraform plan
 
 
 
-\# Crear la infraestructura
+# Crear la infraestructura
 
 terraform apply
 
@@ -200,19 +199,14 @@ Puedes personalizar la infraestructura modificando las variables en `variables.t
 
 
 
-| Variable | Descripción | Valor por defecto |
+| Variable        | Descripción                     | Valor por defecto |
+|-----------------|---------------------------------|-------------------|
+| `aws_region`    | Región de AWS                   | `eu-west-1`       |
+| `project_name`  | Nombre del proyecto             | `terraform-demo`  |
+| `environment`   | Entorno (dev/prod)              | `dev`             |
+| `instance_type` | Tipo de instancia EC2           | `t2.micro`        |
+| `vpc_cidr`      | CIDR de la VPC                  | `10.0.0.0/16`     |
 
-|----------|-------------|-------------------|
-
-| `aws\_region` | Región de AWS | `eu-west-1` |
-
-| `project\_name` | Nombre del proyecto | `terraform-demo` |
-
-| `environment` | Entorno (dev/prod) | `dev` |
-
-| `instance\_type` | Tipo de instancia EC2 | `t2.micro` |
-
-| `vpc\_cidr` | CIDR de la VPC | `10.0.0.0/16` |
 
 
 
@@ -242,19 +236,19 @@ terraform-aws-infrastructure/
 
 
 
-- \*\*VPC\*\*: Red virtual privada aislada
+- **VPC**: Red virtual privada aislada
 
-- \*\*Internet Gateway\*\*: Permite acceso a internet
+- **Internet Gateway**: Permite acceso a internet
 
-- \*\*Subnet pública\*\*: Subred con IPs públicas
+- **Subnet pública**: Subred con IPs públicas
 
-- \*\*Route Table\*\*: Tabla de rutas para tráfico
+- **Route Table**: Tabla de rutas para tráfico
 
-- \*\*Security Group\*\*: Firewall virtual (puertos 80 y 22)
+- **Security Group**: Firewall virtual (puertos 80 y 22)
 
-- \*\*EC2 Instance\*\*: Servidor virtual con Apache
+- **EC2 Instance**: Servidor virtual con Apache
 
-- \*\*S3 Bucket\*\*: Almacenamiento de objetos
+- **S3 Bucket**: Almacenamiento de objetos
 
 
 
@@ -284,7 +278,7 @@ Este proyecto utiliza recursos del Free Tier de AWS:
 
 
 
-\## Lo que aprendí
+## Lo que aprendí
 
 
 
