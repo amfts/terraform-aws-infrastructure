@@ -1,4 +1,4 @@
-\# Infraestructura AWS con Terraform
+# Infraestructura AWS con Terraform
 
 
 
@@ -6,7 +6,7 @@ Proyecto de infraestructura como código (IaC) que despliega una arquitectura we
 
 
 
-\## Descripción
+## Descripción
 
 
 
@@ -14,33 +14,33 @@ Este proyecto automatiza el despliegue de una infraestructura completa en AWS qu
 
 
 
-\- VPC (Virtual Private Cloud) con configuración de red
+- VPC (Virtual Private Cloud) con configuración de red
 
-\- Subnet pública con acceso a internet
+- Subnet pública con acceso a internet
 
-\- Internet Gateway y tablas de rutas
+- Internet Gateway y tablas de rutas
 
-\- Security Group configurado para tráfico HTTP y SSH
+- Security Group configurado para tráfico HTTP y SSH
 
-\- Instancia EC2 con servidor web Apache
+- Instancia EC2 con servidor web Apache
 
-\- Bucket S3 para almacenamiento
-
-
-
-\## Tecnologías utilizadas
+- Bucket S3 para almacenamiento
 
 
 
-\- Terraform 1.7+
-
-\- AWS (Amazon Web Services)
-
-\- Amazon Linux 2023
+## Tecnologías utilizadas
 
 
 
-\## Arquitectura
+- Terraform 1.7+
+
+- AWS (Amazon Web Services)
+
+- Amazon Linux 2023
+
+
+
+## Arquitectura
 
 
 
@@ -80,19 +80,19 @@ S3 Bucket (almacenamiento)
 
 
 
-\- Cuenta de AWS
+- Cuenta de AWS
 
-\- Terraform instalado (>= 1.0)
+- Terraform instalado (>= 1.0)
 
-\- AWS CLI configurado con credenciales
-
-
-
-\## Configuración
+- AWS CLI configurado con credenciales
 
 
 
-\### 1. Configurar credenciales AWS
+## Configuración
+
+
+
+### 1. Configurar credenciales AWS
 
 
 
@@ -104,7 +104,7 @@ aws configure
 
 
 
-\### 2. Clonar el repositorio
+### 2. Clonar el repositorio
 
 
 
@@ -130,11 +130,11 @@ terraform init
 
 
 
-\## Uso
+## Uso
 
 
 
-\### Desplegar infraestructura
+### Desplegar infraestructura
 
 
 
@@ -158,17 +158,17 @@ Terraform te pedirá confirmación. Escribe `yes` para continuar.
 
 
 
-\### Verificar el despliegue
+### Verificar el despliegue
 
 
 
 Después del despliegue, Terraform mostrará:
 
-\- IP pública de la instancia EC2
+- IP pública de la instancia EC2
 
-\- URL del servidor web
+- URL del servidor web
 
-\- Nombre del bucket S3
+- Nombre del bucket S3
 
 
 
@@ -176,7 +176,7 @@ Abre la URL en tu navegador para ver el servidor web funcionando.
 
 
 
-\### Destruir infraestructura
+### Destruir infraestructura
 
 
 
@@ -192,7 +192,7 @@ Esto eliminará todos los recursos creados.
 
 
 
-\## Variables configurables
+## Variables configurables
 
 
 
@@ -216,7 +216,7 @@ Puedes personalizar la infraestructura modificando las variables en `variables.t
 
 
 
-\## Estructura del proyecto
+## Estructura del proyecto
 
 
 
@@ -242,45 +242,45 @@ terraform-aws-infrastructure/
 
 
 
-\- \*\*VPC\*\*: Red virtual privada aislada
+- \*\*VPC\*\*: Red virtual privada aislada
 
-\- \*\*Internet Gateway\*\*: Permite acceso a internet
+- \*\*Internet Gateway\*\*: Permite acceso a internet
 
-\- \*\*Subnet pública\*\*: Subred con IPs públicas
+- \*\*Subnet pública\*\*: Subred con IPs públicas
 
-\- \*\*Route Table\*\*: Tabla de rutas para tráfico
+- \*\*Route Table\*\*: Tabla de rutas para tráfico
 
-\- \*\*Security Group\*\*: Firewall virtual (puertos 80 y 22)
+- \*\*Security Group\*\*: Firewall virtual (puertos 80 y 22)
 
-\- \*\*EC2 Instance\*\*: Servidor virtual con Apache
+- \*\*EC2 Instance\*\*: Servidor virtual con Apache
 
-\- \*\*S3 Bucket\*\*: Almacenamiento de objetos
-
-
-
-\## Seguridad
+- \*\*S3 Bucket\*\*: Almacenamiento de objetos
 
 
 
-\- El Security Group permite SSH (puerto 22) desde cualquier IP. En producción, restringe esto a tu IP.
-
-\- Las credenciales AWS no están en el código (se usan desde AWS CLI).
-
-\- El bucket S3 tiene acceso público bloqueado por defecto.
+## Seguridad
 
 
 
-\## Costos
+- El Security Group permite SSH (puerto 22) desde cualquier IP. En producción, restringe esto a tu IP.
+
+- Las credenciales AWS no están en el código (se usan desde AWS CLI).
+
+- El bucket S3 tiene acceso público bloqueado por defecto.
+
+
+
+## Costos
 
 
 
 Este proyecto utiliza recursos del Free Tier de AWS:
 
-\- EC2 t2.micro: 750 horas/mes gratis (primer año)
+- EC2 t2.micro: 750 horas/mes gratis (primer año)
 
-\- S3: 5GB gratis (primer año)
+- S3: 5GB gratis (primer año)
 
-\- VPC, subnets, security groups: Sin costo
+- VPC, subnets, security groups: Sin costo
 
 
 
@@ -288,29 +288,29 @@ Este proyecto utiliza recursos del Free Tier de AWS:
 
 
 
-\- Provisionar infraestructura en AWS con Terraform
+- Provisionar infraestructura en AWS con Terraform
 
-\- Configurar redes virtuales (VPC, subnets, routing)
+- Configurar redes virtuales (VPC, subnets, routing)
 
-\- Gestionar seguridad con Security Groups
+- Gestionar seguridad con Security Groups
 
-\- Automatizar despliegue de servidores con user data
+- Automatizar despliegue de servidores con user data
 
-\- Gestionar estado de infraestructura con Terraform
+- Gestionar estado de infraestructura con Terraform
 
-\- Buenas prácticas de IaC (variables, outputs, modularización)
-
-
-
-\## Autor
+- Buenas prácticas de IaC (variables, outputs, modularización)
 
 
 
-Alberto - Ingeniero de Telecomunicaciones especializado en DevOps
+## Autor
 
 
 
-\## Licencia
+Alberto Martínez- Ingeniero de Telecomunicaciones especializado en DevOps
+
+
+
+## Licencia
 
 
 
